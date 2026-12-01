@@ -1,5 +1,5 @@
 # -my-first-portfolio
-# Hello! I'm Shruthi 👋
+# Hello! I'm Shruthi 
 
 ## About Me
 I am a B.Tech Artificial Intelligence and Data Science student at CARE College of Engineering.
